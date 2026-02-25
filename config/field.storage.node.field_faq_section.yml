@@ -1,0 +1,20 @@
+uuid: e6740f35-46df-4d4d-b4cc-c64a0ce31ba5
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_faq_section
+field_name: field_faq_section
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

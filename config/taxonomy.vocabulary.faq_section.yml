@@ -1,0 +1,9 @@
+uuid: a0bbd056-865d-40f3-951d-a37ec26e21af
+langcode: en
+status: true
+dependencies: {  }
+name: 'Faq section'
+vid: faq_section
+description: 'Secciones para Faq'
+weight: 0
+new_revision: false

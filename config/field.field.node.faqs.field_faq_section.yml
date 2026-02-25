@@ -1,0 +1,29 @@
+uuid: a6fb4734-0264-460c-b0ed-9202583233ce
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_faq_section
+    - node.type.faqs
+    - taxonomy.vocabulary.faq_section
+id: node.faqs.field_faq_section
+field_name: field_faq_section
+entity_type: node
+bundle: faqs
+label: faq_section
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      faq_section: faq_section
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,19 @@
+uuid: 81073e14-a277-41ca-8e7a-d5b8f32f80e0
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_faq_answer_auxiliar
+    - node.type.faqs
+id: node.faqs.field_faq_answer_auxiliar
+field_name: field_faq_answer_auxiliar
+entity_type: node
+bundle: faqs
+label: faq_answer_auxiliar
+description: 'Campo auxiliar para guardar las respuestas para que el buscador pueda buscar contenido, el campo faqfield no permite buscar por pregunta y respuesta por eso utilizamo este campo y title'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

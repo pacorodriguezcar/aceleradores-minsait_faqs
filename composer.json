@@ -1,0 +1,15 @@
+{
+    "name": "minsait/minsait_faqs",
+    "description": "Receta que instala el TC faqs y el módulo faqfield",
+    "type": "drupal-recipe",
+    "version": "1.0.0",
+    "require": {
+        "drupal/faqfield": "^8.0",
+        "drupal/better_exposed_filters": "^7.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "drupal/core-recipe-unpack": true
+        }
+    }
+}

@@ -1,0 +1,18 @@
+uuid: c749218d-cce3-4724-ab2c-be1d18f59a16
+langcode: es
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_faq_show_in_home
+field_name: field_faq_show_in_home
+entity_type: node
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

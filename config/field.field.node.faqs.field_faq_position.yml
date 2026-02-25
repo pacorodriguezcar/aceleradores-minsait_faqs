@@ -1,0 +1,25 @@
+uuid: 879d34a5-df8b-4e5a-a639-e20b8bf0885e
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_faq_position
+    - node.type.faqs
+id: node.faqs.field_faq_position
+field_name: field_faq_position
+entity_type: node
+bundle: faqs
+label: Posición
+description: 'Posición en al que aparece'
+required: false
+translatable: false
+default_value:
+  -
+    value: 100
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

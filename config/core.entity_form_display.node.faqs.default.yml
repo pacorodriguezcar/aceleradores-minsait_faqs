@@ -1,0 +1,120 @@
+uuid: c4f46448-5369-4152-8676-45ce21eebdec
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.node.faqs.field_faq
+    - field.field.node.faqs.field_faq_answer_auxiliar
+    - field.field.node.faqs.field_faq_enlace
+    - field.field.node.faqs.field_faq_position
+    - field.field.node.faqs.field_faq_seccion
+    - field.field.node.faqs.field_faq_show_in_home
+    - node.type.faqs
+  module:
+    - chosen_field
+    - faqfield
+    - path
+id: node.faqs.default
+targetEntityType: node
+bundle: faqs
+mode: default
+content:
+  created:
+    type: datetime_timestamp
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_faq:
+    type: faqfield_default
+    weight: 7
+    region: content
+    settings:
+      answer_widget: textarea
+      question_title: Pregunta
+      answer_title: Respuesta
+      question_field_required: true
+      answer_field_required: true
+      advanced:
+        question_length: 255
+        question_size: 100
+        question_rows: 0
+        answer_rows: 6
+    third_party_settings: {  }
+  field_faq_enlace:
+    type: entity_reference_autocomplete
+    weight: 28
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_faq_position:
+    type: number
+    weight: 26
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_faq_seccion:
+    type: chosen_select
+    weight: 8
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_faq_show_in_home:
+    type: boolean_checkbox
+    weight: 27
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 0
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  field_faq_answer_auxiliar: true
+  title: true

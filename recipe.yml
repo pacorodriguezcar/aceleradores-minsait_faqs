@@ -1,0 +1,24 @@
+name: FAQs de Minsait
+description: Instala el TC faqs y el módulo faqfield
+type: Drupal CMS
+install:
+  - faqfield
+  - better_exposed_filters
+config:
+  strict:
+    # Storage de campos FAQs
+    - field.storage.node.field_faq
+    - field.storage.node.field_faq_answer_auxiliar
+    - field.storage.node.field_faq_position
+    - field.storage.node.field_faq_show_in_home
+    - field.storage.node.field_faq_section
+    # Tipo de contenido FAQs
+    - node.type.faqs
+    # Campos del tipo de contenido FAQs
+    - field.field.node.faqs.field_faq
+    - field.field.node.faqs.field_faq_answer_auxiliar
+    - field.field.node.faqs.field_faq_position
+    - field.field.node.faqs.field_faq_show_in_home
+    - field.field.node.faqs.field_faq_section
+    - taxonomy.vocabulary.faq_section
+

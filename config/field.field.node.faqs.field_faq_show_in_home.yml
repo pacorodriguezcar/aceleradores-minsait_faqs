@@ -1,0 +1,23 @@
+uuid: 42349eeb-9aa7-44c1-b5fe-e9a622b93c9a
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_faq_show_in_home
+    - node.type.faqs
+id: node.faqs.field_faq_show_in_home
+field_name: field_faq_show_in_home
+entity_type: node
+bundle: faqs
+label: 'Mostrar en portada'
+description: 'Mostrar en el bloque de la portada'
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Activado
+  off_label: Desactivado
+field_type: boolean

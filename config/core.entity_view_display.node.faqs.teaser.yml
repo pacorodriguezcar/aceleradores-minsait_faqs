@@ -1,0 +1,34 @@
+uuid: 0c8f9ae0-ebdf-4040-a109-b0c3ea385874
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.faqs.field_faq
+    - field.field.node.faqs.field_faq_answer_auxiliar
+    - field.field.node.faqs.field_faq_enlace
+    - field.field.node.faqs.field_faq_position
+    - field.field.node.faqs.field_faq_seccion
+    - field.field.node.faqs.field_faq_show_in_home
+    - node.type.faqs
+  module:
+    - user
+id: node.faqs.teaser
+targetEntityType: node
+bundle: faqs
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_faq: true
+  field_faq_answer_auxiliar: true
+  field_faq_enlace: true
+  field_faq_position: true
+  field_faq_seccion: true
+  field_faq_show_in_home: true
+  langcode: true
+  search_api_excerpt: true

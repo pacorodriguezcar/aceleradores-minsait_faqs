@@ -1,0 +1,22 @@
+uuid: c9fc90ae-ce1f-4b19-8dae-77840d3c1832
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_faq
+    - node.type.faqs
+  module:
+    - faqfield
+id: node.faqs.field_faq
+field_name: field_faq
+entity_type: node
+bundle: faqs
+label: FAQ
+description: FAQ
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  default_format: plain_text
+field_type: faqfield
